@@ -1,0 +1,124 @@
+*{
+
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+background-image:url(./images/Screenshot\ 2025-04-30\ 223351.png);
+background-repeat: no-repeat;
+background-size: cover;
+letter-spacing: 4px;
+}
+
+#wrapper{
+
+    background-color: rgba(41, 45, 56, 0.614);
+    max-width: 960px;
+    border: 3px solid #080606;
+    margin:40px auto;
+    padding: 20px;
+    border-radius:5px;
+}
+#page-banner {
+    background-color: #3520d9;
+    padding:5px 0;
+    text-align: center;
+    color: white;
+    margin: 3px
+}
+
+#movie-list,#add-movie{
+
+
+    margin:30px ;
+
+}
+
+#movie-list ul li{
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 0;
+    border-bottom: 1px solid #ddd;
+
+}
+
+/* li hover: highlight the left edge and change background */
+#movie-list ul li:hover{
+    border-left: 2px solid #9361bf;
+    background-color: #fafafa;
+}
+
+.delete{
+    background-color: #df5b3f;
+    padding: 5px 10px;
+    color: white;
+    border-radius:4px;
+    cursor: pointer;
+}
+
+.delete:hover{
+    filter: brightness(0.95);
+}
+
+/* edit button styling */
+.edit{
+    background-color: #0b2d95; 
+    color: white;
+    padding: px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-right: 8px;
+    font-size: 0.95rem;
+    justify-self: center;
+}
+.edit:hover{
+    background-color: #e69a3a;
+}
+
+/* ensure the movie name uses remaining space and controls align right */
+.name{
+    flex: 1 1 auto;
+    align-self: center;
+}
+
+.controls{
+    display: inline-flex;
+    gap: 8px;
+    align-items: center;
+}
+#add-movie{
+
+
+    width: 400px;
+    margin: 0 auto ;
+}
+
+#add-movie input {
+
+    margin:20px 0 ;
+    padding:10px ;
+    border:1px solid #ccc ;
+    width: 300px;
+    border-radius:4px ;
+
+}
+
+#add-movie button{
+
+    background: rgb(77, 90, 192);
+    border:none ;
+    color:#fff ;
+    padding: 10px 16px;
+    border-radius: 3px;
+    cursor:pointer  ;
+    font-size: 17px;
+}
+
+#add-movie button:hover {
+    background: rgb(239, 5, 44);
+
+
+
+}
